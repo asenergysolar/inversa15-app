@@ -1,0 +1,59 @@
+const translations = {
+es:{
+announcement:"Soluciones digitales para empresas con visión de crecimiento",navHome:"Inicio",navServices:"Servicios",navPortfolio:"Portafolio",navAbout:"Nosotros",navContact:"Contacto",navQuote:"Cotizar proyecto ↗",
+heroEyebrow:"AGENCIA DIGITAL · COLOMBIA & GLOBAL",heroTitle:"Tu negocio.<br><em>En el siguiente nivel.</em>",heroLead:"Creamos experiencias web y estrategias digitales que ayudan a las empresas a destacar, conectar con sus clientes y crecer.",heroCta:"Hablemos de tu proyecto",heroSecondary:"Explorar servicios",heroProof:"Ideas claras. Diseño estratégico. Crecimiento digital.",artKicker:"PRESENCIA DIGITAL",artGrowth:"Crece con intención",chipStrategy:"Estrategia",chipResults:"Más visibilidad",
+metricOne:"Estrategia antes que diseño",metricTwo:"Experiencias adaptables",metricThree:"Enfoque en resultados",metricFour:"Acompañamiento cercano",
+servicesEyebrow:"LO QUE HACEMOS",servicesTitle:"Soluciones para<br><em>avanzar.</em>",servicesIntro:"Un ecosistema de servicios digitales para construir una presencia sólida y convertir oportunidades en crecimiento.",serviceWeb:"Sitios corporativos, landing pages y tiendas online con diseño responsive y una experiencia clara para tus clientes.",serviceCare:"Mantenimiento, actualizaciones, revisión de funcionamiento y soporte para mantener tu sitio al día.",serviceMarketing:"Estrategias de contenido, redes sociales y campañas digitales alineadas con los objetivos de tu negocio.",serviceGrowth:"Optimización SEO y mejoras de presencia orgánica para facilitar que tus clientes te encuentren en buscadores.",serviceLink:"Conocer el servicio ↗",
+portfolioEyebrow:"TRABAJO Y CONCEPTOS",portfolioTitle:"Ideas que toman<br><em>forma digital.</em>",portfolioIntro:"Una selección inicial de trabajo realizado y conceptos visuales creados para mostrar distintas posibilidades digitales.",realProjectLabel:"PROYECTO REALIZADO",conceptLabel:"CONCEPTO DEMOSTRATIVO",solarDesc:"Sitio web corporativo para una empresa del sector de energía solar.",urbanDesc:"Concepto de experiencia web para una marca inmobiliaria.",coffeeDesc:"Concepto de identidad y página promocional para cafetería.",portfolioNote:"Los proyectos identificados como concepto son ejemplos demostrativos, no trabajos contratados por clientes.",
+aboutEyebrow:"SOBRE NEXVIA",aboutTitle:"Tecnología con<br><em>visión de negocio.</em>",aboutText:"Somos una marca digital enfocada en ayudar a empresas y emprendimientos a construir una presencia online profesional. Combinamos diseño, tecnología y estrategia para crear soluciones útiles, claras y preparadas para crecer.",valueOne:"Escuchamos tus objetivos",valueTwo:"Diseñamos una solución",valueThree:"Construimos y mejoramos",
+processEyebrow:"ASÍ TRABAJAMOS",processTitle:"De la idea al<br><em>próximo paso.</em>",processIntro:"Un proceso sencillo y transparente para que sepas qué sigue en cada etapa.",stepOneTitle:"Conversamos",stepOneText:"Conocemos tu negocio, tus necesidades y tus objetivos.",stepTwoTitle:"Proponemos",stepTwoText:"Definimos alcance, entregables, tiempos y cotización.",stepThreeTitle:"Desarrollamos",stepThreeText:"Diseñamos, construimos y revisamos contigo.",stepFourTitle:"Acompañamos",stepFourText:"Entregamos el proyecto y acordamos el soporte necesario.",
+quoteEyebrow:"EMPECEMOS",quoteTitle:"Tu próximo proyecto<br><em>empieza aquí.</em>",quoteText:"Cuéntanos qué necesitas. Revisaremos tu solicitud y podremos conversar sobre el alcance y los siguientes pasos.",quoteDirect:"¿Prefieres hablar directamente?",formTitle:"Solicita una cotización",formSubtitle:"Cuéntanos un poco sobre tu proyecto.",formName:"Nombre",formEmail:"Correo electrónico",formService:"Servicio que necesitas",formChoose:"Selecciona un servicio",formDetails:"Cuéntanos sobre tu proyecto",formButton:"Enviar solicitud por WhatsApp",formPrivacy:"Al enviar, se abrirá WhatsApp con los datos que compartiste para que puedas confirmar el mensaje.",footerTag:"Tu negocio. En el siguiente nivel.",footerExplore:"EXPLORAR",footerContact:"CONTACTO",rights:"Todos los derechos reservados.",footerMade:"Diseño, tecnología y crecimiento.",namePlaceholder:"Tu nombre",emailPlaceholder:"nombre@empresa.com",detailsPlaceholder:"¿Qué te gustaría lograr?",formError:"Completa tu nombre, correo y servicio para continuar.",configError:"La información de contacto de la agencia aún no está configurada. Escríbenos cuando los datos estén disponibles."
+},
+en:{
+announcement:"Digital solutions for businesses with a vision for growth",navHome:"Home",navServices:"Services",navPortfolio:"Portfolio",navAbout:"About",navContact:"Contact",navQuote:"Get a quote ↗",
+heroEyebrow:"DIGITAL AGENCY · COLOMBIA & GLOBAL",heroTitle:"Your business.<br><em>On the next level.</em>",heroLead:"We create web experiences and digital strategies that help businesses stand out, connect with customers and grow.",heroCta:"Let's discuss your project",heroSecondary:"Explore services",heroProof:"Clear ideas. Strategic design. Digital growth.",artKicker:"DIGITAL PRESENCE",artGrowth:"Grow with purpose",chipStrategy:"Strategy",chipResults:"More visibility",
+metricOne:"Strategy before design",metricTwo:"Responsive experiences",metricThree:"Results-driven approach",metricFour:"Close support",
+servicesEyebrow:"WHAT WE DO",servicesTitle:"Solutions to<br><em>move forward.</em>",servicesIntro:"A digital services ecosystem to build a strong online presence and turn opportunities into growth.",serviceWeb:"Business websites, landing pages and online stores with responsive design and a clear customer experience.",serviceCare:"Maintenance, updates, functionality checks and support to keep your website up to date.",serviceMarketing:"Content, social media and digital campaign strategies aligned with your business goals.",serviceGrowth:"SEO optimization and organic visibility improvements to help customers find you in search engines.",serviceLink:"Explore service ↗",
+portfolioEyebrow:"WORK & CONCEPTS",portfolioTitle:"Ideas taking<br><em>digital shape.</em>",portfolioIntro:"An initial selection of completed work and visual concepts showcasing different digital possibilities.",realProjectLabel:"COMPLETED PROJECT",conceptLabel:"DEMONSTRATION CONCEPT",solarDesc:"Corporate website for a company in the solar energy sector.",urbanDesc:"Website experience concept for a real estate brand.",coffeeDesc:"Brand identity and promotional website concept for a coffee shop.",portfolioNote:"Items marked as concepts are demonstrations, not commissioned client projects.",
+aboutEyebrow:"ABOUT NEXVIA",aboutTitle:"Technology with<br><em>business vision.</em>",aboutText:"We are a digital brand focused on helping businesses and entrepreneurs build a professional online presence. We combine design, technology and strategy to create useful, clear solutions built to grow.",valueOne:"We listen to your goals",valueTwo:"We design a solution",valueThree:"We build and improve",
+processEyebrow:"HOW WE WORK",processTitle:"From an idea to<br><em>the next step.</em>",processIntro:"A simple, transparent process so you know what comes next at every stage.",stepOneTitle:"Discover",stepOneText:"We learn about your business, needs and goals.",stepTwoTitle:"Plan",stepTwoText:"We define scope, deliverables, timeline and quote.",stepThreeTitle:"Build",stepThreeText:"We design, develop and review with you.",stepFourTitle:"Support",stepFourText:"We deliver the project and agree on any required support.",
+quoteEyebrow:"LET'S START",quoteTitle:"Your next project<br><em>starts here.</em>",quoteText:"Tell us what you need. We'll review your request and discuss the scope and next steps.",quoteDirect:"Would you rather talk directly?",formTitle:"Request a quote",formSubtitle:"Tell us a little about your project.",formName:"Name",formEmail:"Email address",formService:"Service you need",formChoose:"Choose a service",formDetails:"Tell us about your project",formButton:"Send request via WhatsApp",formPrivacy:"WhatsApp will open with the details you provided so you can review and send the message.",footerTag:"Your business. On the next level.",footerExplore:"EXPLORE",footerContact:"CONTACT",rights:"All rights reserved.",footerMade:"Design, technology and growth.",namePlaceholder:"Your name",emailPlaceholder:"name@company.com",detailsPlaceholder:"What would you like to achieve?",formError:"Please enter your name, email and service to continue.",configError:"The agency contact details have not been configured yet."
+}};
+let currentLang="es";
+function t(key){return translations[currentLang][key]||translations.es[key]||key}
+function setLanguage(lang){
+  currentLang=lang;document.documentElement.lang=lang;
+  document.querySelectorAll("[data-i18n]").forEach(el=>{const k=el.dataset.i18n;if(t(k))el.textContent=t(k)});
+  document.querySelectorAll("[data-i18n-html]").forEach(el=>{const k=el.dataset.i18nHtml;if(t(k))el.innerHTML=t(k)});
+  const toggle=document.getElementById("languageToggle");toggle.textContent=lang==="es"?"EN":"ES";
+  document.querySelector('[name="name"]').placeholder=t("namePlaceholder");
+  document.querySelector('[name="email"]').placeholder=t("emailPlaceholder");
+  document.querySelector('[name="details"]').placeholder=t("detailsPlaceholder");
+  document.title=lang==="es"?"NEXVIA DIGITAL | Tu negocio. En el siguiente nivel.":"NEXVIA DIGITAL | Your business. On the next level.";
+}
+function configuredWhatsApp(){const n=window.NEXVIA_CONFIG?.whatsapp||"";return /^\d{10,15}$/.test(n)?n:""}
+function configuredEmail(){const e=window.NEXVIA_CONFIG?.email||"";return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)?e:""}
+function applyContactLinks(){
+  const number=configuredWhatsApp(),url=number?`https://wa.me/${number}`:"#";
+  ["directWhatsapp","footerWhatsapp","floatingWhatsapp"].forEach(id=>{const el=document.getElementById(id);el.href=url;if(!number)el.addEventListener("click",e=>{e.preventDefault();alert(t("configError"))})});
+  const email=configuredEmail(),mail=document.getElementById("footerEmail");mail.href=email?`mailto:${email}`:"#";
+  if(!email)mail.addEventListener("click",e=>{e.preventDefault();alert(t("configError"))});
+}
+document.addEventListener("DOMContentLoaded",()=>{
+  setLanguage("es");applyContactLinks();document.getElementById("year").textContent=new Date().getFullYear();
+  document.getElementById("languageToggle").addEventListener("click",()=>setLanguage(currentLang==="es"?"en":"es"));
+  const menu=document.querySelector(".menu-toggle"),nav=document.querySelector(".nav");
+  menu.addEventListener("click",()=>{const open=nav.classList.toggle("open");menu.setAttribute("aria-expanded",String(open));menu.textContent=open?"×":"☰"});
+  nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");menu.setAttribute("aria-expanded","false");menu.textContent="☰"}));
+  document.getElementById("quoteForm").addEventListener("submit",e=>{
+    e.preventDefault();const data=new FormData(e.currentTarget),name=String(data.get("name")||"").trim(),email=String(data.get("email")||"").trim(),service=String(data.get("service")||"").trim(),details=String(data.get("details")||"").trim();
+    const status=document.getElementById("formStatus");
+    if(!name||!email||!service){status.textContent=t("formError");return}
+    const number=configuredWhatsApp();if(!number){status.textContent=t("configError");return}
+    const message=(currentLang==="es"?"Hola NEXVIA DIGITAL. Quiero solicitar una cotización.\n\n":"Hello NEXVIA DIGITAL. I'd like to request a quote.\n\n")+
+      `${t("formName")}: ${name}\n${t("formEmail")}: ${email}\n${t("formService")}: ${service}\n${t("formDetails")}: ${details||"-"}`;
+    window.open(`https://wa.me/${number}?text=${encodeURIComponent(message)}`,"_blank","noopener");
+    status.textContent=currentLang==="es"?"Se abrió WhatsApp. Revisa y envía tu solicitud.":"WhatsApp opened. Review and send your request.";
+    e.currentTarget.reset();
+  });
+});
